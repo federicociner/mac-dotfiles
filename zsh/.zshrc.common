@@ -234,7 +234,7 @@ fi
 
 # ----------------------------- shell options ------------------------------ #
 setopt dotglob                # include dotfiles in globs
-source ~/.aliases
+[[ -f ~/.dotfiles/zsh/.aliases ]] && source ~/.dotfiles/zsh/.aliases
 
 # -------------------------------- prompt ---------------------------------- #
 # Pure (Homebrew), colours matched to Catppuccin Frappe. Git status is async,
